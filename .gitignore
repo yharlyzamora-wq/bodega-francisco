@@ -9,3 +9,7 @@ data/
 # Secretos: NUNCA subir
 application-local.properties
 .env
+
+# Archivos generados durante el mantenimiento
+backups/
+*.sql.tmp
